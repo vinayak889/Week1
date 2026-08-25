@@ -3,42 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HTML5 Semantic Structure Example">
-    <meta name="author" content="Vinayak">
-    <title>Week 1 Day 1</title>
+    <meta name="description" content="CSS Flexbox and Grid Layout">
+    <title>Week 1 Day 2 - CSS Layout</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <header>
-        <h1>My Website</h1>
+        <nav class="navbar">
+            <h2>My Website</h2>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav aria-label="Main Navigation">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-        </ul>
-    </nav>
-
     <main>
-        <article>
-            <h2>HTML5 Semantics</h2>
-            <p>This article explains semantic HTML elements.</p>
-        </article>
+        <section class="card-grid">
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>Learning CSS Flexbox for responsive layouts.</p>
+            </div>
 
-        <section>
-            <h2>Learning Objectives</h2>
-            <p>Understand HTML5 structure and accessibility.</p>
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>Using CSS Grid to create structured page layouts.</p>
+            </div>
+
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>Combining Flexbox and Grid in modern web design.</p>
+            </div>
         </section>
-
-        <aside>
-            <h3>Related Links</h3>
-            <p>Useful resources for learning HTML.</p>
-        </aside>
     </main>
 
     <footer>
-        <p>&copy; 2026 Vinayak</p>
+        <p>&copy; 2026 My Website. All Rights Reserved.</p>
     </footer>
 
 </body>
